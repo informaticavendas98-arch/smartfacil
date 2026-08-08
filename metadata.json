@@ -1,0 +1,6 @@
+{
+  "name": "SmartFácil - Blog & Guia de Smartphones para Iniciantes",
+  "description": "Plataforma completa de blog acessível para o público sênior e iniciantes aprenderem a mexer no celular, com 15 artigos detalhados, guia de publicação no WordPress, monetização AdSense, e-mail newsletter, SSL e backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
